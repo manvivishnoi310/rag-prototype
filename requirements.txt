@@ -1,0 +1,39 @@
+# Core
+fastapi
+uvicorn
+python-dotenv
+tqdm
+pypdf
+PyPDF2
+sentence-transformers
+google-generativeai
+
+# Vector Stores
+faiss-cpu
+pinecone
+
+# LangChain Ecosystem (for potential future features / integrations)
+langchain
+langchain-core
+langchain-community
+langgraph
+
+# Neo4j Graph DB Support
+neo4j
+
+# Config Management
+pydantic-settings
+
+# Image/Text Processing (for multimodal later)
+pillow
+opencv-python
+
+# Testing and Mocking
+pytest
+pytest-mock
+pydantic-settings
+
+# Optional Logging/Tracing
+loguru
+
+pytesseract

@@ -1,0 +1,3 @@
+This is a simple test document.
+It is used to test RAG upload and embedding.
+Thanks
